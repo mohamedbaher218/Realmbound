@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://choose levell.gd" type="Script" id=1]
+
+[node name="Control" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+
+[node name="Level1Button" type="Button" parent="."]
+margin_left = 360.0
+margin_top = 40.0
+margin_right = 540.0
+margin_bottom = 140.0
+text = "level"
+
+[node name="Level2Button" type="Button" parent="."]
+margin_left = 360.0
+margin_top = 220.0
+margin_right = 540.0
+margin_bottom = 320.0
+rect_rotation = 0.191076
+text = "level2"
+
+[node name="BossButton" type="Button" parent="."]
+margin_left = 360.0
+margin_top = 380.0
+margin_right = 540.0
+margin_bottom = 480.0
+text = "POSS"

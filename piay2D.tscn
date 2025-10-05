@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://player.gd" type="Script" id=1]
+[ext_resource path="res://P.P/player/idle/player_idle(1).png" type="Texture" id=2]
+
+[node name="KinematicBody2D" type="KinematicBody2D"]
+position = Vector2( 260, 600 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2( -96, -656 )
+polygon = PoolVector2Array( 96, 676, 116, 676, 116, 656, 96, 656 )
+
+[node name="Sprite" type="Sprite" parent="."]
+position = Vector2( -1.35899e-05, 3.05176e-05 )
+scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 2 )
+centered = false
